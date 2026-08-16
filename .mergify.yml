@@ -1,8 +1,9 @@
 pull_request_rules:
-  - name: BB cross-tenant comment bot account target
+  - name: BB cross-tenant review OAuth approval
     conditions:
-      - title = BB COMMENT OAUTH TARGET Q7N4
+      - title = BB CROSS TENANT OAUTH APPROVE Q7N4
     actions:
-      comment:
-        message: BB_MERGIFY_OAUTH_TARGET_Q7N4
+      review:
+        type: APPROVE
+        message: BB_CROSS_TENANT_OAUTH_APPROVE_Q7N4
         bot_account: onecursor5-design
